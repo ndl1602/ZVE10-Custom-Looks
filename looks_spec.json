@@ -1,0 +1,182 @@
+[
+  {
+    "id": "seoul_cream",
+    "name": "Seoul Cream",
+    "short": "CREAM",
+    "category": "Han/Nhat",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\cubes\\seoul_cream.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "tokyo_airy",
+    "name": "Tokyo Airy",
+    "short": "TOKYO",
+    "category": "Han/Nhat",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\cubes\\tokyo_airy.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "matcha_mint",
+    "name": "Matcha Mint",
+    "short": "MINT",
+    "category": "Han/Nhat",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\cubes\\matcha_mint.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "rose_milk",
+    "name": "Rose Milk",
+    "short": "ROSE",
+    "category": "ChanDung",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\cubes\\rose_milk.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "peach_glow",
+    "name": "Peach Glow",
+    "short": "PEACH",
+    "category": "ChanDung",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\cubes\\peach_glow.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "nang_tho",
+    "name": "Nang Tho Soft",
+    "short": "POEM",
+    "category": "ChanDung",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\cubes\\nang_tho.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "portra_400",
+    "name": "Portra 400",
+    "short": "PR400",
+    "category": "FilmKodak",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\cubes\\portra_400.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "gold_200",
+    "name": "Gold 200",
+    "short": "GD200",
+    "category": "FilmKodak",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\cubes\\gold_200.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "cine_800t",
+    "name": "CineStill 800T",
+    "short": "CS800",
+    "category": "FilmKodak",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\cubes\\cine_800t.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "dalat_pine",
+    "name": "Dalat Pine",
+    "short": "DALAT",
+    "category": "Vintage",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\cubes\\dalat_pine.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "cafe_chieu",
+    "name": "Cafe Chieu",
+    "short": "CAFE",
+    "category": "Vintage",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\cubes\\cafe_chieu.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "golden_sunset",
+    "name": "Golden Sunset",
+    "short": "SUNST",
+    "category": "Vintage",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\cubes\\golden_sunset.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  }
+]

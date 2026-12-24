@@ -1,0 +1,170 @@
+[
+  {
+    "id": "seoul_cream",
+    "name": "Seoul Cream",
+    "short": "CREAM",
+    "json": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\trained\\seoul_cream.json",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "tokyo_airy",
+    "name": "Tokyo Airy",
+    "short": "TOKYO",
+    "json": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\trained\\tokyo_airy.json",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "matcha_mint",
+    "name": "Matcha Mint",
+    "short": "MINT",
+    "json": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\trained\\matcha_mint.json",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "rose_milk",
+    "name": "Rose Milk",
+    "short": "ROSE",
+    "json": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\trained\\rose_milk.json",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "peach_glow",
+    "name": "Peach Glow",
+    "short": "PEACH",
+    "json": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\trained\\peach_glow.json",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "nang_tho",
+    "name": "Nang Tho Soft",
+    "short": "POEM",
+    "json": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\trained\\nang_tho.json",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "portra_400",
+    "name": "Portra 400",
+    "short": "PR400",
+    "json": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\trained\\portra_400.json",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "gold_200",
+    "name": "Gold 200",
+    "short": "GD200",
+    "json": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\trained\\gold_200.json",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "cine_800t",
+    "name": "CineStill 800T",
+    "short": "CS800",
+    "json": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\trained\\cine_800t.json",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "dalat_pine",
+    "name": "Dalat Pine",
+    "short": "DALAT",
+    "json": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\trained\\dalat_pine.json",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "cafe_chieu",
+    "name": "Cafe Chieu",
+    "short": "CAFE",
+    "json": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\trained\\cafe_chieu.json",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "golden_sunset",
+    "name": "Golden Sunset",
+    "short": "SUNST",
+    "json": "D:\\AGENT LUONG\\Projects\\ZVE10-Custom-Looks\\trained\\golden_sunset.json",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  }
+]
